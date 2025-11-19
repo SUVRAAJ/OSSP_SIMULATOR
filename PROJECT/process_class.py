@@ -10,7 +10,7 @@ class process_state(Enum):
 
 #Standard class handling all kinds of processes in a system
 class Process:
-    def __init__(self,time,P_id,Name,arrival_time=0,priority=0,memory_reqd=0):
+    def __init__(self,P_id,Name,time,arrival_time=0,priority=0,memory_reqd=0):
         #properties of a process 
         self.P_id=P_id
         self.Name=Name
@@ -153,7 +153,6 @@ class Process:
     def get_progress_percentage(self):
         if self.b_time == 0:
             return 100.0
-        return (self.time_executed / self.b_time) * 100
-    
+        return (self.time_executed / self.b_time) * 100 #basic math jitna execute hua divided by total burtst time
 
 
